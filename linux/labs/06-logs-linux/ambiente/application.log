@@ -1,0 +1,7 @@
+2026-11-25 10:00:00 INFO Aplicacao iniciada
+2026-11-25 10:01:00 INFO Conexao estabelecida
+2026-11-25 10:02:00 WARNING Memoria acima do esperado
+2026-11-25 10:03:00 ERROR Falha na conexao com banco de dados
+2026-11-25 10:04:00 INFO Tentativa de reconexao
+2026-11-25 10:05:00 ERROR Timeout no banco de dados
+2026-11-25 10:06:00 INFO Servico recuperado
